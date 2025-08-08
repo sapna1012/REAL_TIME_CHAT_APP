@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat App</title>
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+  <nav>
+    <div class="heading">
+      <img class="logo" src="logochatify.png" alt="Logo">
+      <!-- <h1>Chatify</h1> -->
+    </div>
+  </nav>
+  <div class="container" id="message-container"></div>
+  <form id="send-container">
+    <input id="messageInp" autocomplete="off" placeholder="Type a message" />
+    <button class="btn" type="submit">Send</button>
+  </form>
+
+
+  <script defer src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+
+
+  <script defer src="client.js"></script>
+</body>
+
+</html>

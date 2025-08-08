@@ -1,0 +1,101 @@
+body{
+    background-image :linear-gradient(rgb(255,255,255),rgb(109,39,239));
+    
+}
+.heading {
+  display: flex;
+  align-items: center; /* vertically center image and text */
+  justify-content: center; /* center the whole heading in nav */
+  gap: 10px; /*space between image and text */
+} 
+
+.logo {
+  width: 240px;
+  height: 60px;
+}
+
+.heading h1 {
+  color: black;
+  font-size: 40px;
+  margin: 0; /* remove default margin */
+}
+.container{
+    max-width: 955px;
+    border: 2px solid black;
+    margin: auto;
+    height: 60vh;
+    padding: 33px;
+    overflow-y: auto;
+    margin-bottom: 23px;
+}
+.message {
+   
+    max-width: 50%;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #e0e0e0;
+    word-wrap: break-word;
+    position: relative; /* To allow positioning of timestamp below */
+  }
+  
+  .right {
+    background-color: #daf8cb;
+    
+    margin-left: auto;
+    text-align: left;
+    float: right;
+    clear: both;
+  }
+  
+  .left {
+    background-color: #f1f1f1;
+   
+    margin-right: auto;
+    text-align: left;
+    float: left;
+    clear: both;
+  }
+  
+  .msg-text {
+    font-size: 1em;
+  }
+  
+  .timestamp {
+    font-size: 0.75em;
+    color: gray;
+    margin-top: 5px; /* Space between message and timestamp */
+    text-align: right; /* Align timestamp to the right */
+    margin-left: auto;
+    margin-right: 0; /* Ensure it's aligned to the right */
+  }
+  
+
+  
+/* .left{
+    float: left;
+    clear: both;
+}
+.right{
+    float: right;
+    clear: both;
+} */
+#send-container{
+    display: block;
+    margin: auto;
+    text-align: center;
+    max-width: 985px;
+    width: 100%;
+}
+#messageInp{
+    width: 89%;
+    border: 2px solid black;
+    border-radius: 6px;
+    height: 34px;
+} 
+.btn{ 
+    cursor: pointer;
+    border: 2px solid black;
+    border-radius: 6px;
+    height: 40px;
+}
